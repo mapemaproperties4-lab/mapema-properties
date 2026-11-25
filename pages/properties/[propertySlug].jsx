@@ -18,6 +18,7 @@ import Footer from "../../components/Footer";
 import Nav from "../../components/Nav";
 import PropertyGallery from "../../components/PropertyGallery";
 import PropertyLinks from "../../components/PropertyLinks";
+import PropertyVideos from "../../components/PropertyVideos";
 import RelatedProperties from "../../components/RelatedProperties";
 import Breadcrumbs from "../../components/widgets/Breadcrumbs";
 import { SITE_URL } from "../../utils/constants";
@@ -335,6 +336,7 @@ export default function PropertyPage({ data: listing, related }) {
                 </div>
               )}
             </section>
+            <PropertyVideos videoLink={listing.video_link} listingTitle={listingTitle} />
             {/* <BookViewingForm
               id={listing.source_ref || router.query.propertySlug}
               link={`${
